@@ -20,7 +20,7 @@ const Navbar = () => {
       
       <Link to="/" className="max-md:flex-1" onClick={handleNavClick}>
       {console.log('Logo src:', assets.cinebooker)}
-        <img src={assets.cinebooker} alt="Logo" className="w-36 h-auto" />
+        <img src={assets.logo} alt="Logo" className="w-36 h-auto" />
       </Link>
 
       <div className={`
@@ -38,7 +38,7 @@ const Navbar = () => {
         <Link className="hover:text-primary transition" onClick={handleNavClick} to="/">Home</Link>
         <Link className="hover:text-primary transition" onClick={handleNavClick} to="/movies">Movies</Link>
         <Link className="hover:text-primary transition" onClick={handleNavClick} to="/">Theaters</Link>
-        <Link className="hover:text-primary transition" onClick={handleNavClick} to="/">Release</Link>
+        <Link className="hover:text-primary transition" onClick={handleNavClick} to="/admin">Admin</Link>
         <Link className="hover:text-primary transition" onClick={handleNavClick} to="/favorite">Favorites</Link>
       </div>
 
